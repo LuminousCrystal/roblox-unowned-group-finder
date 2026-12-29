@@ -1,0 +1,14 @@
+# build output
+/groupfinder
+dist/
+
+# scan results
+results/
+test-run/
+
+# private settings (webhook URL, proxy passwords)
+config.yaml
+proxies.txt
+
+# backups
+*.bak

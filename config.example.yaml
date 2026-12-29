@@ -1,0 +1,17 @@
+# groupfinder configuration
+start: 1
+end: 100000
+mode: sequential          # sequential | random
+workers: 1
+rate: 1                   # max requests per second
+debug: false              # show errors
+keywords:
+  - "trading"
+  - "mm2"
+exclude:
+  - "free"
+  - "giveaway"
+min_members: 50
+proxies: []               # e.g. ["http://user:pass@host:port"]
+webhook: ""               # Discord webhook URL, optional
+out: ""                   # override export path; default is UserCacheDir/groupfinder
