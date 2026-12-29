@@ -39,4 +39,4 @@ Scanning takes time, so `groupfinder` is built to be stopped and resumed wheneve
 
 ## Flags & Configuration
 
-For a complete list of flags and customization options, see [here.](FLAGS.md.)
+For a complete list of flags and customization options, see [here.](FLAGS.md)
